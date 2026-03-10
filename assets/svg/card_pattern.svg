@@ -1,0 +1,178 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Calque_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" viewBox="0 0 369 146">
+  <!-- Generator: Adobe Illustrator 30.2.1, SVG Export Plug-In . SVG Version: 2.1.1 Build 1)  -->
+  <defs>
+    <style>
+      .st0 {
+        fill: url(#Dégradé_sans_nom_9);
+      }
+
+      .st1 {
+        fill: url(#Dégradé_sans_nom_6);
+      }
+
+      .st2 {
+        fill: url(#Dégradé_sans_nom_7);
+      }
+
+      .st3 {
+        fill: url(#Dégradé_sans_nom_4);
+      }
+
+      .st4 {
+        fill: url(#Dégradé_sans_nom_5);
+      }
+
+      .st5 {
+        fill: url(#Dégradé_sans_nom_2);
+      }
+
+      .st6 {
+        fill: url(#Dégradé_sans_nom_3);
+      }
+
+      .st7 {
+        fill: url(#Dégradé_sans_nom_8);
+      }
+
+      .st8 {
+        fill: url(#Dégradé_sans_nom);
+      }
+
+      .st9 {
+        fill: url(#Dégradé_sans_nom_19);
+      }
+
+      .st10 {
+        fill: url(#Dégradé_sans_nom_18);
+      }
+
+      .st11 {
+        fill: url(#Dégradé_sans_nom_13);
+      }
+
+      .st12 {
+        fill: url(#Dégradé_sans_nom_10);
+      }
+
+      .st13 {
+        fill: url(#Dégradé_sans_nom_12);
+      }
+
+      .st14 {
+        fill: url(#Dégradé_sans_nom_15);
+      }
+
+      .st15 {
+        fill: url(#Dégradé_sans_nom_11);
+      }
+
+      .st16 {
+        fill: url(#Dégradé_sans_nom_17);
+      }
+
+      .st17 {
+        fill: url(#Dégradé_sans_nom_14);
+      }
+
+      .st18 {
+        fill: url(#Dégradé_sans_nom_16);
+      }
+    </style>
+    <linearGradient id="Dégradé_sans_nom" data-name="Dégradé sans nom" x1="370" y1="94.7" x2="1.5" y2="94.7" gradientTransform="translate(0 148) scale(1 -1)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fff"/>
+      <stop offset="1" stop-color="#d2161e"/>
+    </linearGradient>
+    <linearGradient id="Dégradé_sans_nom_2" data-name="Dégradé sans nom 2" x1="370" y1="47.8" x2="1.5" y2="47.8" gradientTransform="translate(0 148) scale(1 -1)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fff"/>
+      <stop offset="1" stop-color="#d2161e"/>
+    </linearGradient>
+    <linearGradient id="Dégradé_sans_nom_3" data-name="Dégradé sans nom 3" x1="370" y1="-16.3" x2="1.5" y2="-16.3" gradientTransform="translate(0 148) scale(1 -1)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fff"/>
+      <stop offset="1" stop-color="#d2161e"/>
+    </linearGradient>
+    <linearGradient id="Dégradé_sans_nom_4" data-name="Dégradé sans nom 4" x1="370" y1="35.4" x2="1.5" y2="35.4" gradientTransform="translate(0 148) scale(1 -1)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fff"/>
+      <stop offset="1" stop-color="#d2161e"/>
+    </linearGradient>
+    <linearGradient id="Dégradé_sans_nom_5" data-name="Dégradé sans nom 5" x1="370" y1="41.4" x2="1.5" y2="41.4" gradientTransform="translate(0 148) scale(1 -1)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fff"/>
+      <stop offset="1" stop-color="#d2161e"/>
+    </linearGradient>
+    <linearGradient id="Dégradé_sans_nom_6" data-name="Dégradé sans nom 6" x1="370" y1="47.4" x2="1.5" y2="47.4" gradientTransform="translate(0 148) scale(1 -1)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fff"/>
+      <stop offset="1" stop-color="#d2161e"/>
+    </linearGradient>
+    <linearGradient id="Dégradé_sans_nom_7" data-name="Dégradé sans nom 7" x1="370" y1="5.3" x2="1.5" y2="5.3" gradientTransform="translate(0 148) scale(1 -1)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fff"/>
+      <stop offset="1" stop-color="#d2161e"/>
+    </linearGradient>
+    <linearGradient id="Dégradé_sans_nom_8" data-name="Dégradé sans nom 8" x1="370" y1="53.8" x2="1.5" y2="53.8" gradientTransform="translate(0 148) scale(1 -1)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fff"/>
+      <stop offset="1" stop-color="#d2161e"/>
+    </linearGradient>
+    <linearGradient id="Dégradé_sans_nom_9" data-name="Dégradé sans nom 9" x1="370" y1="123.7" x2="1.5" y2="123.7" gradientTransform="translate(0 148) scale(1 -1)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fff"/>
+      <stop offset="1" stop-color="#d2161e"/>
+    </linearGradient>
+    <linearGradient id="Dégradé_sans_nom_10" data-name="Dégradé sans nom 10" x1="370" y1="63.1" x2="1.5" y2="63.1" gradientTransform="translate(0 148) scale(1 -1)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fff"/>
+      <stop offset="1" stop-color="#d2161e"/>
+    </linearGradient>
+    <linearGradient id="Dégradé_sans_nom_11" data-name="Dégradé sans nom 11" x1="370" y1="72.5" x2="1.5" y2="72.5" gradientTransform="translate(0 148) scale(1 -1)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fff"/>
+      <stop offset="1" stop-color="#d2161e"/>
+    </linearGradient>
+    <linearGradient id="Dégradé_sans_nom_12" data-name="Dégradé sans nom 12" x1="370" y1="104" x2="1.5" y2="104" gradientTransform="translate(0 148) scale(1 -1)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fff"/>
+      <stop offset="1" stop-color="#d2161e"/>
+    </linearGradient>
+    <linearGradient id="Dégradé_sans_nom_13" data-name="Dégradé sans nom 13" x1="370" y1="113.4" x2="1.5" y2="113.4" gradientTransform="translate(0 148) scale(1 -1)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fff"/>
+      <stop offset="1" stop-color="#d2161e"/>
+    </linearGradient>
+    <linearGradient id="Dégradé_sans_nom_14" data-name="Dégradé sans nom 14" x1="370" y1="8.7" x2="1.5" y2="8.7" gradientTransform="translate(0 148) scale(1 -1)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fff"/>
+      <stop offset="1" stop-color="#d2161e"/>
+    </linearGradient>
+    <linearGradient id="Dégradé_sans_nom_15" data-name="Dégradé sans nom 15" x1="370" y1="11" x2="1.5" y2="11" gradientTransform="translate(0 148) scale(1 -1)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fff"/>
+      <stop offset="1" stop-color="#d2161e"/>
+    </linearGradient>
+    <linearGradient id="Dégradé_sans_nom_16" data-name="Dégradé sans nom 16" x1="370" y1="6.4" x2="1.5" y2="6.4" gradientTransform="translate(0 148) scale(1 -1)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fff"/>
+      <stop offset="1" stop-color="#d2161e"/>
+    </linearGradient>
+    <linearGradient id="Dégradé_sans_nom_17" data-name="Dégradé sans nom 17" x1="370" y1="-.5" x2="1.5" y2="-.5" gradientTransform="translate(0 148) scale(1 -1)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fff"/>
+      <stop offset="1" stop-color="#d2161e"/>
+    </linearGradient>
+    <linearGradient id="Dégradé_sans_nom_18" data-name="Dégradé sans nom 18" x1="370" y1="1.8" x2="1.5" y2="1.8" gradientTransform="translate(0 148) scale(1 -1)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fff"/>
+      <stop offset="1" stop-color="#d2161e"/>
+    </linearGradient>
+    <linearGradient id="Dégradé_sans_nom_19" data-name="Dégradé sans nom 19" x1="370" y1="4.1" x2="1.5" y2="4.1" gradientTransform="translate(0 148) scale(1 -1)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fff"/>
+      <stop offset="1" stop-color="#d2161e"/>
+    </linearGradient>
+  </defs>
+  <path class="st8" d="M-10.5,44.6l4.8-4.8,19.4,19.8.3,5-2.6,2.1-21.8-22.2Z"/>
+  <path class="st5" d="M-40.7,99.3c11.7,0,21.1-9.4,21.1-21.1v-28.2s4.7-4.7,4.7-4.7l46.7,46.7-63.2,63.2-46.7-46.7,19.3-19.3c.9,1.4,1.9,2.8,3.1,4,3.8,3.8,9.1,6.2,14.9,6.2Z"/>
+  <path class="st6" d="M-18,162.9l34.4-34.4h42.1c6,0,10.8,4.8,10.8,10.8v10.7l-50.2,50.2-37.2-37.2h0Z"/>
+  <path class="st3" d="M327.6,91.6l4.8-4.8,46.7,46.7-4.8,4.8-46.7-46.7Z"/>
+  <path class="st4" d="M333.9,85.3l4.1-4.1,46.7,46.7-4.1,4.1-46.7-46.7h0Z"/>
+  <path class="st1" d="M340.2,78.9l3.4-3.4,46.7,46.7-3.4,3.4-46.7-46.7Z"/>
+  <path class="st2" d="M343.5,125.8l37.9,37.9h-61.1v-28.3c0-12.1,14.6-18.1,23.2-9.6Z"/>
+  <path class="st7" d="M346.6,72.6l2.7-2.7,44.6,44.6.2,2.9-1.5,1.2-46-46Z"/>
+  <path class="st0" d="M360,48.6l-11.2-11.2c.3-.6.8-1.3,1.4-1.8L385.9,0l46.3,46.3-2.8,2.3h-69.4Z"/>
+  <path class="st12" d="M352.9,66.2l2-2,38.2,38.2v2.2c.1,0-1,.9-1,.9l-39.3-39.3h0Z"/>
+  <path class="st15" d="M360.6,58.6l31.9,31.9v1.4c0,0-.7.6-.7.6l-32.6-32.6,1.4-1.4Z"/>
+  <path class="st13" d="M-4.2,38.2L-.1,34.2l13.1,13.5.2,4.3-2.3,1.8-15.1-15.5h0Z"/>
+  <path class="st11" d="M2.2,31.9l3.4-3.4,6.7,7.1.2,3.6-1.9,1.5L2.2,31.9h0Z"/>
+  <path class="st17" d="M298.5,130.4l-.8,1,16.9,16.9,1.7-1.7-16-16h-1.9c0-.1,0-.1,0-.1Z"/>
+  <path class="st14" d="M308.2,130.2l-.6.8,12.7,12.8,1.3-1.3-12-12.1h-1.4Z"/>
+  <path class="st18" d="M287.5,129.6l-1,1.3,22.8,22.7,2.3-2.3-21.5-21.5-2.5-.2h0Z"/>
+  <path class="st16" d="M254.5,127.2l-1.8,2.2,40.3,40.3,4.1-4-38.2-38.2-4.3-.3Z"/>
+  <path class="st10" d="M265.5,128l-1.5,1.9,34.4,34.4,3.5-3.5-32.6-32.6-3.7-.3Z"/>
+  <path class="st9" d="M276.5,128.8l-1.3,1.6,28.6,28.6,2.9-2.9-27.1-27.1-3.1-.2Z"/>
+</svg>

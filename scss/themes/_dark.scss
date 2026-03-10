@@ -1,0 +1,42 @@
+@mixin dark-vars {
+  --color-bg-card: #1e2433;
+  --color-bg-page: #13161f;
+  --color-bg-match-card-tv: #292f42;
+  --color-text-primary: #ffffff;
+  --color-text-secondary: #ffffff;
+  --color-score-bg: #565b68;
+  --color-score-text: #ffffff;
+  --color-border: #2d3548;
+  --shadow-card: 0 2px 12px rgba(0, 0, 0, 0.4);
+  --shadow-badge-live: 2rem -1rem 8rem 4rem #962730;
+}
+
+@mixin light-vars {
+  --color-bg-card: #ffffff;
+  --color-bg-page: #f0f0f0;
+  --color-bg-match-card-tv: #f0f0f0;
+  --color-text-primary: #1a1a2e;
+  --color-text-secondary: #6b7280;
+  --color-score-bg: #565b68;
+  --color-score-text: #ffffff;
+  --color-border: #e5e7eb;
+  --shadow-card: 0 2px 12px rgba(0, 0, 0, 0.08);
+  --shadow-badge-live: 0 0 10rem 3rem #962730;
+}
+
+// ── Méthode 1 : automatique via préférences système
+@media (prefers-color-scheme: dark) {
+  :root {
+    @include dark-vars;
+  }
+}
+
+// ── Méthode 2 : manuelle — force le dark
+html.theme-dark {
+  @include dark-vars;
+}
+
+// ── Méthode 3 : manuelle — force le light (écrase la media query)
+html.theme-light {
+  @include light-vars;
+}

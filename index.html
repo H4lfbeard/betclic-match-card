@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Betclic – Match Card</title>
+    <link rel="stylesheet" href="css/main.css" />
+  </head>
+  <body>
+    <main class="page">
+      <button
+        class="theme-toggle"
+        aria-label="Activer le mode sombre"
+        id="themeToggle"
+      >
+        🌙 Dark Mode
+      </button>
+      <!-- UPCOMING MATCH CARD -->
+      <article
+        class="match-card"
+        aria-label="Paris SG contre Marseille, Ligue 1 McDonald's® Journée 24"
+      >
+        <div
+          class="match-card__header"
+          role="group"
+          aria-label="Informations de la compétition"
+        >
+          <div class="match-card__league">
+            <div class="match-card__league-icons" aria-hidden="true">
+              <img
+                class="match-card__league-icon"
+                src="assets/svg/icon_sport_football.svg"
+                alt=""
+              />
+              <img
+                class="match-card__league-icon"
+                src="assets/svg/icon_ligue_1.svg"
+                alt=""
+              />
+            </div>
+            <p class="match-card__league-name">Ligue 1 McDonald's® · J24</p>
+          </div>
+          <button
+            class="match-card__tv"
+            type="button"
+            aria-label="Voir le match en streaming"
+          >
+            <img
+              src="assets/svg/icon_betclic_tv_prematch.svg"
+              alt=""
+              aria-hidden="true"
+            />
+          </button>
+        </div>
+
+        <div
+          class="match-card__teams"
+          role="group"
+          aria-label="Équipes et horaire"
+        >
+          <div class="match-card__team">
+            <img
+              class="match-card__team-logo"
+              src="assets/images/logo_psg.png"
+              alt="Logo Paris SG"
+            />
+            <span class="match-card__team-name">Paris SG</span>
+          </div>
+
+          <div class="match-card__datetime">
+            <span class="match-card__date">Demain</span>
+            <span class="match-card__time">20:45</span>
+          </div>
+
+          <div class="match-card__team match-card__team--away">
+            <img
+              class="match-card__team-logo"
+              src="assets/images/logo_om.png"
+              alt="Logo Marseille"
+            />
+            <span class="match-card__team-name">Marseille</span>
+          </div>
+        </div>
+
+        <div
+          class="match-card__odds"
+          role="group"
+          aria-label="Cotes disponibles"
+        >
+          <button
+            class="match-card__odd match-card__odd--home"
+            type="button"
+            aria-label="Parier sur Paris SG, cote 1,33"
+          >
+            <span class="match-card__odd-label">Paris SG</span>
+            <strong class="match-card__odd-value">1,33</strong>
+          </button>
+          <button
+            class="match-card__odd match-card__odd--draw"
+            type="button"
+            aria-label="Parier sur match nul, cote 3,40"
+          >
+            <span class="match-card__odd-label">Nul</span>
+            <strong class="match-card__odd-value">3,40</strong>
+          </button>
+          <button
+            class="match-card__odd match-card__odd--away"
+            type="button"
+            aria-label="Parier sur Marseille, cote 5,20"
+          >
+            <span class="match-card__odd-label">Marseille</span>
+            <strong class="match-card__odd-value">5,20</strong>
+          </button>
+        </div>
+      </article>
+
+      <!-- LIVE MATCH CARD -->
+      <article
+        class="match-card match-card--live"
+        aria-label="Match en direct : Paris SG contre Marseille"
+      >
+        <div class="match-card__bg" aria-hidden="true">
+          <img
+            class="match-card__bg-image"
+            src="assets/images/illustration_psg.png"
+            alt=""
+          />
+          <div class="match-card__bg-pattern"></div>
+        </div>
+
+        <div
+          class="match-card__header"
+          role="group"
+          aria-label="Informations de la compétition"
+        >
+          <div class="match-card__league">
+            <div class="match-card__league-icons" aria-hidden="true">
+              <img
+                class="match-card__league-icon"
+                src="assets/svg/icon_sport_football.svg"
+                alt=""
+              />
+              <img
+                class="match-card__league-icon"
+                src="assets/svg/icon_eu.svg"
+                alt=""
+              />
+            </div>
+            <p class="match-card__league-name">Champions League · J1</p>
+          </div>
+          <span
+            class="match-card__badge match-card__badge--live"
+            aria-label="Match en cours, 64ème minute"
+          >
+            64'
+          </span>
+        </div>
+
+        <div>
+          <div
+            class="match-card__teams"
+            role="group"
+            aria-label="Équipes et score en direct"
+          >
+            <div class="match-card__team">
+              <img
+                class="match-card__team-logo"
+                src="assets/images/logo_psg.png"
+                alt="Logo Paris SG"
+              />
+              <span class="match-card__team-name">Paris SG</span>
+            </div>
+
+            <div class="match-card__score" aria-label="Score actuel : 0 à 0">
+              <span class="match-card__score-value">0 - 0</span>
+            </div>
+
+            <div class="match-card__team match-card__team--away">
+              <img
+                class="match-card__team-logo"
+                src="assets/images/logo_om.png"
+                alt="Logo Marseille"
+              />
+              <span class="match-card__team-name">Marseille</span>
+            </div>
+          </div>
+
+          <div
+            class="match-card__odds"
+            role="group"
+            aria-label="Cotes disponibles"
+          >
+            <button
+              class="match-card__odd match-card__odd--home"
+              type="button"
+              aria-label="Parier sur Paris SG, cote 1,33"
+            >
+              <span class="match-card__odd-label">Paris SG</span>
+              <strong class="match-card__odd-value">1,33</strong>
+            </button>
+            <button
+              class="match-card__odd match-card__odd--draw"
+              type="button"
+              aria-label="Parier sur match nul, cote 3,40"
+            >
+              <span class="match-card__odd-label">Nul</span>
+              <strong class="match-card__odd-value">3,40</strong>
+            </button>
+            <button
+              class="match-card__odd match-card__odd--away"
+              type="button"
+              aria-label="Parier sur Marseille, cote 5,20"
+            >
+              <span class="match-card__odd-label">Marseille</span>
+              <strong class="match-card__odd-value">5,20</strong>
+            </button>
+          </div>
+        </div>
+      </article>
+    </main>
+
+    <script src="js/match-card.js"></script>
+  </body>
+</html>

@@ -1,0 +1,54 @@
+:root {
+  // Background colors
+  --color-bg-card: #ffffff;
+  --color-bg-page: #f0f0f0;
+  --color-bg-pattern: #1a1a2e;
+
+  // Text
+  --color-text-primary: #1a1a2e;
+  --color-text-secondary: #4b515e;
+
+  // Odds
+  --color-odd-bg: #fcdc3c;
+  --color-odd-border: #75849e1a;
+  --color-odd-border-selected: #e8fb1c;
+  --color-odd-text: #1a1a2e;
+  --shadow-card-odd: 0 0.2rem 1rem #e8fb1c;
+
+  // Live badge
+  --color-badge-live-bg: #e63946;
+  --color-badge-live-text: #ffffff;
+
+  // Score
+  --color-score-bg: #2d2d2d;
+  --color-score-text: #ffffff;
+
+  // Border & shadows
+  --color-border: #e5e7eb;
+  --shadow-card: 0 0.125rem 0.75rem #00000014;
+
+  // Spacings
+  --spacing-xs: 0.25rem;
+  --spacing-sm: 0.5rem;
+  --spacing-md: 1rem;
+  --spacing-lg: 1.5rem;
+
+  // Typo
+  --font-size-xs: 0.625rem;
+  --font-size-sm: 0.75rem;
+  --font-size-md: 0.875rem;
+  --font-size-lg: 1rem;
+  --font-size-xl: 1.25rem;
+
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+  --font-weight-bold: 700;
+
+  // Border-radius
+  --radius-sm: 0.5rem;
+  --radius-md: 0.75rem;
+  --radius-lg: 1rem;
+
+  // Transitions
+  --transition-default: 0.3s ease;
+}

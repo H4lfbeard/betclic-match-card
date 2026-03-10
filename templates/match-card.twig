@@ -1,0 +1,157 @@
+
+{% set match = match | default({
+  league:     "Ligue 1 McDonald's®",
+  round:      'J24',
+  league_icon:'assets/svg/icon_ligue_1.svg',
+  home_team:  'Paris SG',
+  away_team:  'Marseille',
+  home_logo:  'assets/images/logo_psg.png',
+  away_logo:  'assets/images/logo_om.png',
+  is_live:    false,
+  date:       'Demain',
+  time:       '20:45',
+  minute:     null,
+  score:      null,
+  bg_image:   null,
+  odds: [
+    { type: 'home', label: 'Paris SG',  value: '1,33' },
+    { type: 'draw', label: 'Nul',       value: '3,40' },
+    { type: 'away', label: 'Marseille', value: '5,20' }
+  ]
+}) %}
+
+<article
+  class="match-card {{ match.is_live ? 'match-card--live' : '' }}"
+  aria-label="{{ match.is_live ? 'Match en direct : ' : '' }}{{ match.home_team }} contre {{ match.away_team }}, {{ match.league }} Journée {{ match.round }}"
+>
+
+
+  {% if match.is_live %}
+    <div class="match-card__bg" aria-hidden="true">
+      <img
+        class="match-card__bg-image"
+        src="{{ match.bg_image }}"
+        alt=""
+      />
+      <div class="match-card__bg-pattern"></div>
+    </div>
+  {% endif %}
+
+
+  <div
+    class="match-card__header"
+    role="group"
+    aria-label="Informations de la compétition"
+  >
+    <div class="match-card__league">
+      <div class="match-card__league-icons" aria-hidden="true">
+        <img
+          class="match-card__league-icon"
+          src="assets/svg/icon_sport_football.svg"
+          alt=""
+        />
+        <img
+          class="match-card__league-icon"
+          src="{{ match.league_icon }}"
+          alt=""
+        />
+      </div>
+      <p class="match-card__league-name">{{ match.league }} · {{ match.round }}</p>
+    </div>
+
+
+    {% if match.is_live %}
+      <span
+        class="match-card__badge match-card__badge--live"
+        role="status"
+        aria-live="polite"
+        aria-label="Match en cours, {{ match.minute }}ème minute"
+      >
+        <span aria-hidden="true">{{ match.minute }}'</span>
+      </span>
+    {% else %}
+      <button
+        class="match-card__tv"
+        type="button"
+        aria-label="Voir {{ match.home_team }} contre {{ match.away_team }} en streaming"
+      >
+        <img
+          src="assets/svg/icon_betclic_tv_prematch.svg"
+          alt=""
+          aria-hidden="true"
+        />
+      </button>
+    {% endif %}
+  </div>
+
+
+  <div
+    class="match-card__teams"
+    role="group"
+    aria-label="{{ match.is_live ? 'Équipes et score en direct' : 'Équipes et horaire' }}"
+  >
+    <div class="match-card__team">
+      <img
+        class="match-card__team-logo"
+        src="{{ match.home_logo }}"
+        alt="Logo {{ match.home_team }}"
+      />
+      <span class="match-card__team-name">{{ match.home_team }}</span>
+    </div>
+
+
+    {% if match.is_live %}
+      <div
+        class="match-card__score"
+        role="status"
+        aria-live="polite"
+        aria-atomic="true"
+        aria-label="Score actuel : {{ match.score | replace({'-': 'à'}) }}"
+      >
+        <span class="match-card__score-value" aria-hidden="true">
+          {{ match.score }}
+        </span>
+      </div>
+    {% else %}
+      <time
+        class="match-card__datetime"
+        datetime="{{ match.datetime_iso | default('') }}"
+        aria-label="{{ match.date }} à {{ match.time }}"
+      >
+        <span class="match-card__date" aria-hidden="true">{{ match.date }}</span>
+        <span class="match-card__time" aria-hidden="true">{{ match.time }}</span>
+      </time>
+    {% endif %}
+
+    <div class="match-card__team match-card__team--away">
+      <img
+        class="match-card__team-logo"
+        src="{{ match.away_logo }}"
+        alt="Logo {{ match.away_team }}"
+      />
+      <span class="match-card__team-name">{{ match.away_team }}</span>
+    </div>
+  </div>
+
+
+  <div
+    class="match-card__odds"
+    role="group"
+    aria-label="Cotes disponibles"
+  >
+    {% for odd in match.odds %}
+      <button
+        class="match-card__odd match-card__odd--{{ odd.type }}"
+        type="button"
+        aria-label="Parier sur {{ odd.type == 'draw' ? 'le match nul' : 'la victoire de ' ~ odd.label }}, cote {{ odd.value }}"
+        aria-pressed="false"
+      >
+        <span class="match-card__odd-label" aria-hidden="true">
+          {{ odd.label }}
+        </span>
+        <strong class="match-card__odd-value">{{ odd.value }}</strong>
+      </button>
+    {% endfor %}
+  </div>
+
+</article>
